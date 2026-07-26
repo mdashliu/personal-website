@@ -41,6 +41,7 @@ body{
     padding: 25px;
 }
 
+/* HOME PAGE */
 /* landing section */
 #landing{
     display: flex;
@@ -54,13 +55,14 @@ body{
     flex: 2;
     padding: 25px 50px;
 }
-#landing .right p {
+#landing .right p{
     font-weight: 600;
     font-size: 24px;
 }
 #joke{
     text-align: right;
     margin-bottom: 50px;
+    font-style: italic;
 }
 
 /* social buttons */
@@ -72,4 +74,58 @@ body{
 }
 .buttonbar img{
     height: 50px;
+}
+
+/* EXPERIENCE PAGE */
+/* resume banner */
+#resumebanner{
+    font-size: 24px;
+    line-height: 12px;
+    margin: 25px 50px;
+    padding: 12px 0px;
+    text-align: center;
+    background-color: #EAF2FD;
+    font-weight: 600;
+    font-style: italic;
+}
+
+/* experience sections */
+.expcategory{
+    margin: 0px 50px;
+    background-color: #EAF2FD;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+.expcategory h2{
+    font-size: 36px;
+    background-color: #95ABD1;
+    color:#FAF9FE;
+    padding: 10px 25px;
+    font-style: italic;
+}
+
+.expitemheader{
+    display: flex;
+    height: 50px;
+}
+.expitemheader .left{
+    flex: 2;
+    padding-left: 25px;
+}
+.expitemheader .right{
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    padding-right: 25px;
+}
+
+.expitem{
+    background-color: #FAF9FE;
+    margin: 0px 25px;
+    border-left: 25px solid #95ABD1;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.expitem ul{
+    padding-bottom: 25px;
 }
